@@ -17,6 +17,12 @@ export function SiteFooter({ year }: { year: number }) {
             {agencyOffer.businessName}
           </Link>
           <p>Independent development. Built on partnership.</p>
+          <a
+            href="https://www.linkedin.com/in/jack-wakeham-a1a224281/"
+            className="underline underline-offset-4 transition-colors hover:text-primary"
+          >
+            LinkedIn
+          </a>
           <p>© {year} {agencyOffer.businessName}</p>
         </div>
       </footer>
@@ -29,6 +35,12 @@ export function SiteFooter({ year }: { year: number }) {
         <RobinMark className="size-9" />
         Odd Robin
       </Link>
+      <a
+        href="https://www.linkedin.com/in/jack-wakeham-a1a224281/"
+        className="font-mono text-xs text-foreground underline underline-offset-4 transition-colors hover:text-primary"
+      >
+        LinkedIn
+      </a>
       <p className="font-mono text-xs uppercase leading-5 tracking-widest text-outline">
         &copy; {year} Odd Robin · Bold digital support for Gloucester small businesses.
       </p>
